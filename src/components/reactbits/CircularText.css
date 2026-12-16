@@ -1,0 +1,6 @@
+.circular-text{position:relative;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);backdrop-filter:blur(8px);display:grid;place-items:center;color:#e0e7ff}
+.circular-text-svg{position:absolute;inset:0;width:100%;height:100%;animation:circular-spin 14s linear infinite}
+.circular-text-svg text{fill:currentColor;font-size:9.5px;letter-spacing:2.5px;font-weight:600}
+.circular-text-center{font-size:22px;color:#8b5cf6}
+@keyframes circular-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.circular-text-svg{animation:none}}

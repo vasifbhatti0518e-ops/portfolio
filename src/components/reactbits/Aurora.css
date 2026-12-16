@@ -1,0 +1,10 @@
+.aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none;background:#05070f}
+.aurora-blob{position:absolute;width:70vmax;height:55vmax;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
+.aurora-blob-a{background:radial-gradient(circle at 30% 30%,#5227ff,transparent 65%);top:-25%;left:-12%;animation:aurora-a 14s ease-in-out infinite alternate}
+.aurora-blob-b{background:radial-gradient(circle at 60% 40%,#19d3a2,transparent 65%);top:-10%;right:-18%;animation:aurora-b 18s ease-in-out infinite alternate}
+.aurora-blob-c{background:radial-gradient(circle at 50% 50%,#ff5fb0,transparent 65%);bottom:-35%;left:22%;opacity:.35;animation:aurora-c 20s ease-in-out infinite alternate}
+.aurora-fade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(5,7,15,.25),rgba(5,7,15,.08) 45%,#05070f 98%)}
+@keyframes aurora-a{from{transform:translate(0,0) scale(1)}to{transform:translate(12%,18%) scale(1.15)}}
+@keyframes aurora-b{from{transform:translate(0,0) scale(1.1)}to{transform:translate(-14%,22%) scale(.95)}}
+@keyframes aurora-c{from{transform:translate(0,0) scale(1)}to{transform:translate(-10%,-14%) scale(1.2)}}
+@media (prefers-reduced-motion:reduce){.aurora-blob{animation:none}}

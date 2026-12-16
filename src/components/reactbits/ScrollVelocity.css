@@ -1,0 +1,5 @@
+.scroll-velocity{overflow:hidden;white-space:nowrap;border-block:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.02);padding:18px 0}
+.scroll-velocity-track{display:inline-flex;animation:scroll-velocity-move 55s linear infinite;will-change:transform}
+.scroll-velocity-track span{font-size:clamp(18px,3vw,30px);font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);padding-right:12px}
+@keyframes scroll-velocity-move{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.scroll-velocity-track{animation:none}}
